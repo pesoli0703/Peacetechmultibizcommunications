@@ -307,3 +307,209 @@ newsletterForm?.addEventListener('submit', (e) => {
   }
   newsletterForm.reset();
 });
+
+// ---------- AI Receptionist Chat ----------
+const chatToggle = document.getElementById('chat-toggle');
+const chatPanel = document.getElementById('chat-panel');
+const chatClose = document.getElementById('chat-close');
+const chatForm = document.getElementById('chat-form');
+const chatInput = document.getElementById('chat-input');
+const chatMessages = document.getElementById('chat-messages');
+const chatSend = document.getElementById('chat-send');
+const chatSuggestions = document.getElementById('chat-suggestions');
+const chatIconOpen = document.getElementById('chat-toggle-icon-open');
+const chatIconClose = document.getElementById('chat-toggle-icon-close');
+
+const chatHistory = [];
+let chatBusy = false;
+let chatOpenedOnce = false;
+
+function setChatOpen(open) {
+  if (!chatPanel || !chatToggle) return;
+  chatPanel.classList.toggle('hidden', !open);
+  chatPanel.classList.toggle('chat-open', open);
+  chatToggle.setAttribute('aria-expanded', String(open));
+  chatIconOpen?.classList.toggle('hidden', open);
+  chatIconClose?.classList.toggle('hidden', !open);
+
+  // hide the ping dot once opened
+  const ping = chatToggle.querySelector('.animate-ping');
+  if (ping && open) ping.parentElement?.classList.add('hidden');
+
+  if (open && !chatOpenedOnce) {
+    chatOpenedOnce = true;
+    addAssistantMessage(
+      "Hi! I'm Peace, Peacetech's AI receptionist. 👋\n\nI can help you learn about our services, get a quote, or figure out the best next step for your project. How can I help you today?"
+    );
+  }
+  if (open) {
+    setTimeout(() => chatInput?.focus(), 100);
+  }
+}
+
+function isChatOpen() {
+  return chatPanel?.classList.contains('chat-open');
+}
+
+chatToggle?.addEventListener('click', () => {
+  setChatOpen(!isChatOpen());
+});
+
+chatClose?.addEventListener('click', () => setChatOpen(false));
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && isChatOpen()) {
+    setChatOpen(false);
+    chatToggle?.focus();
+  }
+});
+
+function scrollChatToBottom() {
+  if (!chatMessages) return;
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+function appendMessage(role, text) {
+  if (!chatMessages) return null;
+  const wrap = document.createElement('div');
+  wrap.className = `mb-3 flex ${role === 'user' ? 'justify-end' : 'justify-start'}`;
+
+  const bubble = document.createElement('div');
+  bubble.className =
+    'chat-msg ' +
+    (role === 'user'
+      ? 'chat-msg-user'
+      : role === 'error'
+      ? 'chat-msg-error'
+      : 'chat-msg-assistant');
+  bubble.textContent = text;
+  wrap.appendChild(bubble);
+  chatMessages.appendChild(wrap);
+  scrollChatToBottom();
+  return wrap;
+}
+
+function addAssistantMessage(text) {
+  appendMessage('assistant', text);
+  chatHistory.push({ role: 'assistant', content: text });
+}
+
+function addUserMessage(text) {
+  appendMessage('user', text);
+  chatHistory.push({ role: 'user', content: text });
+}
+
+function addErrorMessage(text) {
+  appendMessage('error', text);
+}
+
+function showTypingIndicator() {
+  if (!chatMessages) return null;
+  const wrap = document.createElement('div');
+  wrap.id = 'chat-typing';
+  wrap.className = 'mb-3 flex justify-start';
+  wrap.innerHTML =
+    '<div class="chat-msg chat-msg-assistant chat-typing" aria-label="Assistant is typing"><span></span><span></span><span></span></div>';
+  chatMessages.appendChild(wrap);
+  scrollChatToBottom();
+  return wrap;
+}
+
+function removeTypingIndicator() {
+  document.getElementById('chat-typing')?.remove();
+}
+
+function setChatBusy(busy) {
+  chatBusy = busy;
+  if (chatSend) chatSend.disabled = busy;
+  if (chatInput) chatInput.disabled = busy;
+}
+
+async function sendChatMessage(rawText) {
+  const text = (rawText || '').trim();
+  if (!text || chatBusy) return;
+
+  // Hide suggestions after first user interaction
+  if (chatSuggestions) chatSuggestions.classList.add('hidden');
+
+  addUserMessage(text);
+  if (chatInput) {
+    chatInput.value = '';
+    chatInput.style.height = 'auto';
+  }
+
+  setChatBusy(true);
+  showTypingIndicator();
+
+  try {
+    const response = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        messages: chatHistory.map((m) => ({ role: m.role, content: m.content })),
+      }),
+    });
+
+    const data = await response.json().catch(() => ({}));
+    removeTypingIndicator();
+
+    if (!response.ok) {
+      const msg =
+        (data && typeof data.error === 'string' && data.error) ||
+        'Sorry, I could not respond right now. Please try again or reach us on WhatsApp.';
+      addErrorMessage(msg);
+      return;
+    }
+
+    const reply = typeof data.reply === 'string' ? data.reply.trim() : '';
+    if (!reply) {
+      addErrorMessage('Sorry, I could not generate a response. Please try again.');
+      return;
+    }
+
+    addAssistantMessage(reply);
+  } catch (err) {
+    removeTypingIndicator();
+    addErrorMessage('Network error. Please check your connection and try again.');
+    console.error('Chat error:', err);
+  } finally {
+    setChatBusy(false);
+    chatInput?.focus();
+  }
+}
+
+chatForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  sendChatMessage(chatInput?.value || '');
+});
+
+// Enter to send, Shift+Enter for newline
+chatInput?.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendChatMessage(chatInput.value);
+  }
+});
+
+// Auto-resize textarea
+chatInput?.addEventListener('input', () => {
+  chatInput.style.height = 'auto';
+  chatInput.style.height = Math.min(chatInput.scrollHeight, 128) + 'px';
+});
+
+// Suggestion chips
+document.querySelectorAll('.chat-suggestion').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const msg = btn.getAttribute('data-message') || btn.textContent || '';
+    if (!isChatOpen()) setChatOpen(true);
+    sendChatMessage(msg);
+  });
+});
+
+// Open chat from any element with [data-open-chat]
+document.querySelectorAll('[data-open-chat]').forEach((el) => {
+  el.addEventListener('click', (e) => {
+    e.preventDefault();
+    setChatOpen(true);
+  });
+});
