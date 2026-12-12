@@ -5,18 +5,25 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#0B3D91',
-        secondary: '#00AEEF',
-        accent: '#00C853',
-        dark: '#111827',
-        light: '#F8FAFC',
+        primary: '#0B2E6E',
+        'primary-dark': '#071D45',
+        secondary: '#D4A017',
+        'secondary-light': '#E8C45A',
+        accent: '#1A9D63',
+        gold: '#D4A017',
+        dark: '#0A1628',
+        light: '#FAFAF7',
+        ink: '#162033',
+        muted: '#5B6B80',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        heading: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['DM Sans', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        heading: ['DM Sans', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
       },
       boxShadow: {
-        glow: '0 10px 40px -10px rgba(11, 61, 145, 0.35)',
+        glow: '0 10px 40px -10px rgba(11, 46, 110, 0.35)',
+        'glow-gold': '0 10px 40px -10px rgba(212, 160, 23, 0.35)',
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',
