@@ -20,15 +20,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // ---------- Header shadow on scroll ----------
+  // ---------- Header shadow / top state on scroll ----------
   const navbar = document.getElementById('navbar');
   const syncNavbar = () => {
     if (!navbar) return;
-    if (window.scrollY > 10) {
-      navbar.classList.add('shadow-sm');
-    } else {
-      navbar.classList.remove('shadow-sm');
-    }
+    const scrolled = window.scrollY > 40;
+    navbar.classList.toggle('shadow-sm', scrolled);
+    navbar.classList.toggle('header-at-top', !scrolled);
   };
   window.addEventListener('scroll', syncNavbar, { passive: true });
   syncNavbar();
