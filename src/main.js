@@ -506,6 +506,44 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // ---------- Course filters ----------
+  const courseFilters = Array.from(document.querySelectorAll('.course-filter[data-filter]'));
+  const courseCards = Array.from(document.querySelectorAll('.course-card[data-category]'));
+  const coursesCountNum = document.getElementById('courses-count-num');
+
+  const applyCourseFilter = (filter) => {
+    let visible = 0;
+    courseCards.forEach((card) => {
+      const categories = (card.getAttribute('data-category') || '').split(/\s+/).filter(Boolean);
+      const isAskCard = categories.includes('all') && categories.length > 1;
+      const match = filter === 'all' ? true : categories.includes(filter);
+      card.classList.toggle('hidden', !match);
+      // Count only actual course cards (not the "ask" card)
+      if (match && !isAskCard) visible += 1;
+    });
+    if (coursesCountNum) coursesCountNum.textContent = String(visible);
+
+    courseFilters.forEach((btn) => {
+      const active = btn.getAttribute('data-filter') === filter;
+      btn.classList.toggle('active', active);
+      btn.classList.toggle('bg-primary', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('border-primary', active);
+      btn.classList.toggle('bg-white', !active);
+      btn.classList.toggle('text-slate-600', !active);
+      btn.classList.toggle('border-slate-200', !active);
+      btn.classList.toggle('dark:bg-slate-800', !active);
+      btn.classList.toggle('dark:text-slate-300', !active);
+      btn.classList.toggle('dark:border-slate-700', !active);
+    });
+  };
+
+  courseFilters.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      applyCourseFilter(btn.getAttribute('data-filter') || 'all');
+    });
+  });
+
   // ---------- Footer year ----------
   const yearEl = document.getElementById('current-year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
