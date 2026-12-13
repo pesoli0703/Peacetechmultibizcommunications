@@ -102,6 +102,7 @@
             <a href="#home" class="nav-link" data-nav="home">Home</a>
             <a href="#about" class="nav-link" data-nav="about">About</a>
             <a href="#services" class="nav-link" data-nav="services">Services</a>
+            <a href="#courses" class="nav-link" data-nav="courses">Courses</a>
             <a href="#portfolio" class="nav-link" data-nav="portfolio">Work</a>
             <a href="#process" class="nav-link" data-nav="process">Process</a>
             <a href="#faq" class="nav-link" data-nav="faq">FAQ</a>
@@ -157,6 +158,7 @@
           <a href="#home" class="mobile-nav-link">Home</a>
           <a href="#about" class="mobile-nav-link">About</a>
           <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#courses" class="mobile-nav-link">Courses</a>
           <a href="#portfolio" class="mobile-nav-link">Work</a>
           <a href="#process" class="mobile-nav-link">Process</a>
           <a href="#faq" class="mobile-nav-link">FAQ</a>
@@ -526,6 +528,591 @@
             <button type="button" data-open-chat class="btn-primary">Ask the AI receptionist</button>
             <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20need%20help%20choosing%20the%20right%20service." target="_blank" rel="noopener noreferrer" class="btn-outline">Chat on WhatsApp</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="py-20 sm:py-24 lg:py-28 bg-white dark:bg-[#0c1a2e]">
+      <div class="container-shell">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between reveal">
+          <div class="max-w-3xl">
+            <span class="section-kicker">Tech Courses</span>
+            <h2 class="section-title text-balance">Learn practical tech skills, <span class="serif">at your pace.</span></h2>
+            <p class="section-lead">Detailed pre-recorded courses you can learn from anywhere. Each course is <span class="font-semibold text-ink dark:text-white">₦5,000</span> — pick a course, enroll on WhatsApp, and start learning.</p>
+          </div>
+          <div class="flex items-center gap-3 self-start lg:self-auto">
+            <div class="rounded-2xl border border-secondary/20 bg-secondary/5 px-5 py-4 dark:bg-secondary/10">
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted dark:text-slate-400">Per course</p>
+              <p class="mt-1 font-heading text-2xl font-bold text-primary dark:text-secondary-light">₦5,000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="mt-10 reveal">
+          <div class="flex flex-wrap gap-2" id="course-filters" aria-label="Course categories">
+            <button type="button" class="course-filter active rounded-full border border-primary bg-primary px-4 py-2 text-sm font-medium text-white transition-colors" data-filter="all">All courses</button>
+            <button type="button" class="course-filter rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:border-primary/30 hover:text-primary dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-secondary/40 dark:hover:text-secondary-light" data-filter="development">Development</button>
+            <button type="button" class="course-filter rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:border-primary/30 hover:text-primary dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-secondary/40 dark:hover:text-secondary-light" data-filter="design">Design &amp; Creative</button>
+            <button type="button" class="course-filter rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:border-primary/30 hover:text-primary dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-secondary/40 dark:hover:text-secondary-light" data-filter="data-ai">Data, AI &amp; Security</button>
+            <button type="button" class="course-filter rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 transition-colors hover:border-primary/30 hover:text-primary dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-secondary/40 dark:hover:text-secondary-light" data-filter="business">Business &amp; Marketing</button>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div id="courses-grid" class="mt-8 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="data-ai">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Data, AI &amp; Security</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Data Analysis</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn to collect, clean, analyze, and visualize data for smarter decisions.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Data%20Analysis%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="business">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Business &amp; Marketing</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Digital Marketing</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Master practical online marketing strategies to grow brands and drive results.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Digital%20Marketing%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="data-ai">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Data, AI &amp; Security</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Ethical Hacking</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Understand cybersecurity fundamentals and ethical hacking techniques.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Ethical%20Hacking%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Mobile App Development</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Build functional mobile applications from concept to deployment.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Mobile%20App%20Development%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Android Studio Development</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Create Android apps using Android Studio with hands-on, practical lessons.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Android%20Studio%20Development%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Mobile Game Development</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn the fundamentals of building engaging mobile games.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Mobile%20Game%20Development%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">NFT &amp; Web Design</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Explore NFT concepts and design modern, visually striking web experiences.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20NFT%20%26%20Web%20Design%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">UI/UX Design</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Design intuitive, beautiful user interfaces and user experiences.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20UI/UX%20Design%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Arduino Programming</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Program Arduino boards and build practical electronics projects.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Arduino%20Programming%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Web Design &amp; Development</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Build professional, responsive websites from scratch.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Web%20Design%20%26%20Development%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">WordPress</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Create and manage powerful websites with WordPress, step by step.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20WordPress%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Graphics Design</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Create eye-catching visuals for brands, social media, and print.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Graphics%20Design%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="business">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Business &amp; Marketing</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">E-Commerce</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn how to set up and run a profitable online store.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20E-Commerce%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">3D Animation</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Bring ideas to life with 3D modelling and animation techniques.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%203D%20Animation%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="business">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Business &amp; Marketing</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Dropshipping</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Understand the dropshipping model and how to run it effectively.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Dropshipping%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="data-ai">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Data, AI &amp; Security</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">AI / ChatGPT</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn practical AI and ChatGPT skills to work smarter and faster.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20AI%20/%20ChatGPT%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="business">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Business &amp; Marketing</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Cryptocurrency Trading</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn the fundamentals of cryptocurrency markets and trading.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Cryptocurrency%20Trading%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Adobe Premiere Pro</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Edit professional-quality videos with Adobe Premiere Pro.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Adobe%20Premiere%20Pro%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Adobe After Effects</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Create motion graphics and visual effects with After Effects.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Adobe%20After%20Effects%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Adobe Illustrator</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Design logos, illustrations, and vector graphics in Illustrator.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Adobe%20Illustrator%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Adobe Photoshop</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Master photo editing and graphic design in Adobe Photoshop.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Adobe%20Photoshop%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="design">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Design &amp; Creative</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Blender</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Create 3D models, renders, and animations with Blender.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Blender%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="development">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Development</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Angular JS</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Build dynamic web applications with Angular JS.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20Angular%20JS%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+          <article class="course-card card-surface card-hover reveal flex flex-col" data-category="business">
+            <div class="flex items-start justify-between gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-primary dark:bg-secondary/10 dark:text-secondary-light">Business &amp; Marketing</span>
+              <span class="flex-shrink-0 rounded-full bg-secondary/10 px-3 py-1 text-xs font-bold text-secondary-dark dark:text-secondary-light">₦5,000</span>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">YouTube Automation with ChatGPT</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Learn how to automate and grow a YouTube channel using ChatGPT.</p>
+            <div class="mt-5 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Pre-recorded
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="h-3.5 w-3.5 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Self-paced
+              </span>
+            </div>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20the%20YouTube%20Automation%20with%20ChatGPT%20course%20%28%E2%82%A65%2C000%29.%20Please%20share%20the%20details%20and%20payment/enrollment%20steps." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-primary-dark hover:-translate-y-0.5">
+              <span>Enroll on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+
+          <!-- Custom / Ask card -->
+          <article class="course-card reveal flex flex-col rounded-2xl border border-dashed border-secondary/40 bg-secondary/5 p-6 dark:bg-secondary/10" data-category="all development design data-ai business">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-secondary/15 text-secondary">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="mt-4 font-heading text-lg font-bold text-ink dark:text-white">Looking for another course?</h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-muted dark:text-slate-300">Can’t find the course you want? Message us on WhatsApp and we’ll tell you what’s available.</p>
+            <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20ask%20about%20your%20available%20courses." target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border-2 border-primary/20 px-4 py-2.5 text-sm font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-white dark:border-secondary/30 dark:text-secondary-light dark:hover:bg-secondary dark:hover:text-primary-dark">
+              <span>Ask on WhatsApp</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <p id="courses-count" class="mt-6 text-sm text-muted dark:text-slate-400 reveal">Showing <span class="font-semibold text-ink dark:text-white" id="courses-count-num">24</span> courses</p>
+
+        <div class="mt-10 reveal flex flex-col items-start justify-between gap-6 rounded-2xl border border-primary/10 bg-primary/5 p-6 sm:flex-row sm:items-center sm:p-8 dark:bg-primary/20 dark:border-primary/20">
+          <div>
+            <p class="font-heading text-xl font-bold text-ink dark:text-white">Ready to start learning?</p>
+            <p class="mt-1 text-sm text-muted dark:text-slate-300">Pick any course and enroll directly on WhatsApp. Each course is <span class="font-semibold text-ink dark:text-white">₦5,000</span>.</p>
+          </div>
+          <a href="https://wa.me/2348109615982?text=Hello%20Peacetech%2C%20I%20want%20to%20enroll%20for%20a%20course.%20Please%20share%20the%20available%20courses%20and%20enrollment%20details." target="_blank" rel="noopener noreferrer" class="btn-primary">Enroll on WhatsApp</a>
         </div>
       </div>
     </section>
@@ -1073,6 +1660,7 @@
           <ul class="mt-4 space-y-3 text-sm">
             <li><a href="#about" class="text-slate-400 transition-colors hover:text-secondary-light">About</a></li>
             <li><a href="#services" class="text-slate-400 transition-colors hover:text-secondary-light">Services</a></li>
+            <li><a href="#courses" class="text-slate-400 transition-colors hover:text-secondary-light">Courses</a></li>
             <li><a href="#portfolio" class="text-slate-400 transition-colors hover:text-secondary-light">Work</a></li>
             <li><a href="#process" class="text-slate-400 transition-colors hover:text-secondary-light">Process</a></li>
             <li><a href="#faq" class="text-slate-400 transition-colors hover:text-secondary-light">FAQ</a></li>
