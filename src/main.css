@@ -540,3 +540,32 @@
     inset: -10px -10px 24px 20px;
   }
 }
+
+/* Keep the first screen balanced on phones: the founder portrait should support,
+   not dominate, the headline and calls to action. */
+@media (max-width: 639px) {
+  .hero-visual {
+    max-width: min(100%, 24rem);
+  }
+  #home .container-shell {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+  }
+  #home h1 {
+    margin-top: 1.25rem;
+    font-size: clamp(2.2rem, 10vw, 3rem);
+    line-height: 1.08;
+  }
+  #home .hero-photo-wrap {
+    margin-inline: 0.25rem;
+  }
+}
+
+@media (max-width: 380px) {
+  #home .hero-stat-label {
+    font-size: 0.68rem;
+  }
+  #home .hero-photo-wrap > div {
+    border-radius: 1.5rem;
+  }
+}
